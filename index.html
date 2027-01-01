@@ -3,207 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MiniTracker - GPS Track Recording App</title>
-    <meta name="description" content="Simple and convenient GPS track recording app for iOS. Create routes, track journeys, and save them in GPX format.">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
-    
+    <title>MiniTracker — GPS track recording for Android and iOS</title>
+    <meta name="description" content="Record walks, runs and rides on Android and iOS. Resume interrupted recordings and share GPX files with MiniTracker.">
+    <link rel="icon" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <h1 data-en="MiniTracker" data-ru="MiniTracker">MiniTracker</h1>
-                </div>
-                <nav class="nav">
-                    <div class="language-switcher">
-                        <button class="lang-btn active" data-lang="en">EN</button>
-                        <button class="lang-btn" data-lang="ru">RU</button>
-                    </div>
-                </nav>
+<body class="landing">
+<header>
+    <div class="wrap bar">
+        <a class="brand" href="./"><img src="apple-touch-icon.png" width="38" height="38" alt="">MiniTracker</a>
+        <nav>
+            <a href="#features" data-ru="Возможности">Features</a>
+            <a href="#platforms" data-ru="Платформы">Platforms</a>
+            <div class="language-switcher">
+                <button class="lang-btn" lang="en">EN</button>
+                <button class="lang-btn" lang="ru">RU</button>
             </div>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <main id="main-content">
-        <section class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <h1 class="hero-title" data-en="GPS Track Recording Made Simple" data-ru="Запись GPS-треков стала проще">
-                            GPS Track Recording Made Simple
-                        </h1>
-                        <p class="hero-description" data-en="Create routes, track your journeys, and save them in the standard GPX format. Your reliable companion for recording all your adventures." data-ru="Создавайте маршруты, отслеживайте свои путешествия и сохраняйте их в стандартном формате GPX. Ваш надежный спутник для записи всех ваших приключений.">
-                            Create routes, track your journeys, and save them in the standard GPX format. Your reliable companion for recording all your adventures.
-                        </p>
-                        <div class="hero-buttons">
-                            <a href="https://apps.apple.com/ru/app/minitracker-gps/id6749094720?l=en-GB" class="btn btn-primary app-store-link" data-en="Download on App Store" data-ru="Скачать в App Store" data-en-url="https://apps.apple.com/ru/app/minitracker-gps/id6749094720?l=en-GB" data-ru-url="https://apps.apple.com/ru/app/minitracker/id6749094720?l=ru">
-                                Download on App Store
-                            </a>
-                        </div>
-                    </div>
-                    <div class="hero-screenshots">
-                        <div class="screenshot-container">
-                            <img src="Screenshot_light.png" alt="MiniTracker Light Theme" class="screenshot light-theme">
-                            <img src="Screenshot_dark.png" alt="MiniTracker Dark Theme" class="screenshot dark-theme">
-                        </div>
-                    </div>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="wrap columns">
+            <div class="intro">
+                <h1><span data-ru="Запись GPS-треков">GPS tracking</span>
+                    <strong data-ru="на Android и iOS">for Android and iOS</strong></h1>
+                <p data-ru="Записывайте прогулки, пробежки и велопоездки. Следите за скоростью и расстоянием на карте. Делитесь маршрутами в формате GPX.">Record walks, runs and bike rides. Follow your route on the map, check your speed and distance, and share your tracks as GPX files.</p>
+                <div class="stores">
+                    <a class="store" href="https://apps.apple.com/ru/app/minitracker-gps/id6749094720?l=en-GB">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1c.2 2.4-2 5-4.6 5C12 3.8 14.4 1.1 17 1ZM20.9 8.6c-3.5 2-3.2 6.7.7 8.2-1 2.6-2.9 6.2-5.3 6.2-1.6 0-2.3-1-4.1-1s-2.8 1-4.1 1c-2.8 0-6-6-6-10.2C2.1 8.9 4.6 6 8 6c1.7 0 3 1 4.2 1 1 0 2.8-1.2 4.6-1.1 1.9.1 3.2 1.1 4.1 2.7Z"/></svg>
+                        <span><small data-ru="Загрузить для iOS">Download for iOS</small>App Store</span>
+                    </a>
+                    <button class="store" disabled>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2 13 12 3 22Z M4.5 1.5 17 8.6 14 11.1Z M14 13l3 2.5-12.5 7Z M15 12 18 9.2 23 12 18 14.8Z"/></svg>
+                        <span><small data-ru="Скоро в">Coming soon</small>Google Play</span>
+                    </button>
                 </div>
             </div>
-        </section>
-
-    <!-- Features Section -->
-    <section class="features">
-        <div class="container">
-            <h2 class="section-title" data-en="Main Features" data-ru="Основные возможности">
-                Main Features
-            </h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">📍</div>
-                    <h3 data-en="GPS Track Recording" data-ru="Запись GPS-треков">GPS Track Recording</h3>
-                    <ul>
-                        <li data-en="Simple one-tap route recording" data-ru="Простая запись маршрутов одним нажатием">Simple one-tap route recording</li>
-                        <li data-en="Real-time tracking on the map" data-ru="Отслеживание в реальном времени на карте">Real-time tracking on the map</li>
-                        <li data-en="Ability to continue interrupted tracks" data-ru="Возможность продолжения прерванного трека">Ability to continue interrupted tracks</li>
-                        <li data-en="Background operation" data-ru="Работа в фоновом режиме">Background operation</li>
-                    </ul>
+            <div class="gallery">
+                <div class="devices">
+                    <figure>
+                        <figcaption>iOS</figcaption>
+                        <button><img data-platform="ios" alt="iOS" width="800" height="1738"></button>
+                    </figure>
+                    <figure>
+                        <figcaption>Android</figcaption>
+                        <button><img data-platform="android" alt="Android" width="800" height="1778"></button>
+                    </figure>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🗺️</div>
-                    <h3 data-en="Maps" data-ru="Карты">Maps</h3>
-                    <ul>
-                        <li data-en="Google Maps support" data-ru="Поддержка Google Maps">Google Maps support</li>
-                        <li data-en="Apple Maps support" data-ru="Поддержка Apple Maps">Apple Maps support</li>
-                        <li data-en="Yandex Maps support" data-ru="Поддержка Яндекс Карт">Yandex Maps support</li>
-                        <li data-en="Display current track on the map" data-ru="Отображение текущего трека на карте">Display current track on the map</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📊</div>
-                    <h3 data-en="Track Statistics" data-ru="Статистика треков">Track Statistics</h3>
-                    <ul>
-                        <li data-en="Total route distance" data-ru="Общее расстояние маршрута">Total route distance</li>
-                        <li data-en="Travel time" data-ru="Время в пути">Travel time</li>
-                        <li data-en="Maximum and average speed" data-ru="Максимальная и средняя скорость">Maximum and average speed</li>
-                        <li data-en="Current speed" data-ru="Текущая скорость">Current speed</li>
-                    </ul>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📁</div>
-                    <h3 data-en="File Management" data-ru="Управление файлами">File Management</h3>
-                    <ul>
-                        <li data-en="Import GPX files from other applications" data-ru="Импорт GPX файлов из других приложений">Import GPX files from other applications</li>
-                        <li data-en="Export tracks in GPX format" data-ru="Экспорт треков в формате GPX">Export tracks in GPX format</li>
-                        <li data-en="Rename and delete tracks" data-ru="Переименование и удаление треков">Rename and delete tracks</li>
-                        <li data-en="Sort by name or date" data-ru="Сортировка по имени или дате">Sort by name or date</li>
-                    </ul>
+                <div class="screens">
+                    <button data-screen="map" data-ru="Карта">Map</button>
+                    <button data-screen="dark" data-ru="Ночь">Night</button>
+                    <button data-screen="list" data-ru="Треки">Tracks</button>
+                    <button data-screen="resume" data-ru="Черновик">Resume</button>
+                    <button data-screen="settings" data-ru="Настройки">Settings</button>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- Perfect For Section -->
-    <section class="perfect-for">
-        <div class="container">
-            <h2 class="section-title" data-en="Perfect For" data-ru="Идеально подходит для">
-                Perfect For
-            </h2>
-            <div class="activities-grid">
-                <div class="activity-item">
-                    <div class="activity-icon">🥾</div>
-                    <span data-en="Hiking and trekking" data-ru="Пешие прогулки и походы">Hiking and trekking</span>
-                </div>
-                <div class="activity-item">
-                    <div class="activity-icon">🚴</div>
-                    <span data-en="Cycling routes" data-ru="Велосипедные маршруты">Cycling routes</span>
-                </div>
-                <div class="activity-item">
-                    <div class="activity-icon">🏃</div>
-                    <span data-en="Running and training" data-ru="Пробежки и тренировки">Running and training</span>
-                </div>
-                <div class="activity-item">
-                    <div class="activity-icon">✈️</div>
-                    <span data-en="Travel and sightseeing" data-ru="Путешествия и экскурсии">Travel and sightseeing</span>
-                </div>
-                <div class="activity-item">
-                    <div class="activity-icon">🌲</div>
-                    <span data-en="Any outdoor activities" data-ru="Любые активности на открытом воздухе">Any outdoor activities</span>
-                </div>
-            </div>
+    <section class="wrap details" id="features">
+        <h2 data-ru="От старта до финиша">From start to finish</h2>
+        <div class="features">
+            <article>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="6" r="3"/><path d="M8 18h10a3 3 0 0 0 0-6H6a3 3 0 0 1 0-6h10"/></svg>
+                <h3 data-ru="Запись и автосохранение">Recording and autosave</h3>
+                <p data-ru="Запись идёт в фоне. Если приложение закрылось, при следующем запуске MiniTracker предложит продолжить маршрут из сохранённого черновика.">Recording continues in the background. If the app closes unexpectedly, MiniTracker offers to resume from the saved draft the next time you open it.</p>
+            </article>
+            <article>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17a10 10 0 1 1 20 0M12 14l5-6M5 11l2 1M12 5v2M19 12l-2 1"/><circle cx="12" cy="16" r="2"/></svg>
+                <h3 data-ru="Статистика на карте">Live stats on the map</h3>
+                <p data-ru="На карте видны расстояние, время в пути и максимальная скорость. Во время записи вы видите текущую скорость, а в сохранённом треке — среднюю.">See distance, elapsed time and top speed on the map. Check your current speed while recording and your average speed when you open a saved track.</p>
+            </article>
+            <article>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18l-5-5M21 17H3l5 5"/></svg>
+                <h3 data-ru="Обмен треками GPX">Share GPX files</h3>
+                <p data-ru="Переносите треки между Android и iOS. Экспортируйте GPX на одном устройстве, отправьте файл на другое и импортируйте его в разделе «Треки».">Move tracks between Android and iOS. Export a GPX file on one device, send it to the other and import it under Tracks.</p>
+            </article>
         </div>
     </section>
-
-    <!-- Requirements Section -->
-    <section class="requirements">
-        <div class="container">
-            <h2 class="section-title" data-en="Technical Requirements" data-ru="Технические требования">
-                Technical Requirements
-            </h2>
-            <div class="requirements-list">
-                <div class="requirement-item">
-                    <div class="requirement-icon">📱</div>
-                    <span data-en="iOS 17.0 or newer" data-ru="iOS 17.0 или новее">iOS 17.0 or newer</span>
-                </div>
-                <div class="requirement-item">
-                    <div class="requirement-icon">🍎</div>
-                    <span data-en="iPhone, iPad" data-ru="iPhone, iPad">iPhone, iPad</span>
-                </div>
-                <div class="requirement-item">
-                    <div class="requirement-icon">📍</div>
-                    <span data-en="Location access required" data-ru="Доступ к геолокации">Location access required</span>
-                </div>
-            </div>
-            <div class="note">
-                <p data-en="Note: The app requires location permission to record tracks." data-ru="Примечание: Для работы приложения требуется разрешение на использование геолокации для записи треков.">
-                    Note: The app requires location permission to record tracks.
-                </p>
-            </div>
+    <section class="wrap details" id="platforms">
+        <h2 data-ru="Устройства и карты">Devices and maps</h2>
+        <div class="platforms">
+            <article>
+                <h3>Android 8.0+</h3>
+                <p data-ru="Google Карты и Яндекс Карты">Google Maps and Yandex Maps</p>
+            </article>
+            <article>
+                <h3>iOS 17.0+ · iPhone &amp; iPad</h3>
+                <p data-ru="Apple Карты, Google Карты и Яндекс Карты">Apple Maps, Google Maps and Yandex Maps</p>
+            </article>
         </div>
+        <p data-ru="Для записи треков разрешите MiniTracker доступ к геолокации.">Allow MiniTracker to access your location to record tracks.</p>
     </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <div class="cta-content">
-                <h2 data-en="Start Your Adventure Today" data-ru="Начните свое приключение сегодня">
-                    Start Your Adventure Today
-                </h2>
-                <p data-en="Download MiniTracker and start recording your GPS tracks with ease." data-ru="Скачайте MiniTracker и начните легко записывать свои GPS-треки.">
-                    Download MiniTracker and start recording your GPS tracks with ease.
-                </p>
-                <a href="https://apps.apple.com/ru/app/minitracker-gps/id6749094720?l=en-GB" class="btn btn-primary btn-large app-store-link" data-en="Download on App Store" data-ru="Скачать в App Store" data-en-url="https://apps.apple.com/ru/app/minitracker-gps/id6749094720?l=en-GB" data-ru-url="https://apps.apple.com/ru/app/minitracker/id6749094720?l=ru">
-                    Download on App Store
-                </a>
-            </div>
-        </div>
-    </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-            <div class="container">
-                <div class="footer-content">
-                    <div class="footer-links">
-                        <a href="privacy-en.html" data-en="Privacy Policy" data-ru="Политика конфиденциальности" class="privacy-link">Privacy Policy</a>
-                    </div>
-                    <p>&copy; 2025 MiniTracker. <span data-en="All rights reserved." data-ru="Все права защищены.">All rights reserved.</span></p>
-                </div>
-            </div>
-        </footer>
-    </main>
-
-    <script src="script.js"></script>
+</main>
+<footer class="wrap bar">
+    <span>© MiniTracker</span>
+    <a class="privacy-link" href="privacy-en.html" data-ru="Политика конфиденциальности">Privacy Policy</a>
+</footer>
+<dialog>
+    <button aria-label="Close">×</button>
+    <img alt="">
+</dialog>
 </body>
-</html> 
+</html>

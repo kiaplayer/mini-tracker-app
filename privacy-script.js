@@ -1,27 +1,8 @@
 // Privacy Policy Language Switcher
 class PrivacyLanguageManager {
     constructor() {
-        this.currentLang = this.detectCurrentLanguage();
+        this.currentLang = document.documentElement.lang;
         this.init();
-    }
-
-    detectCurrentLanguage() {
-        // Сначала проверяем localStorage для сохраненного языка
-        const savedLang = localStorage.getItem('minitracker_lang');
-        if (savedLang) {
-            return savedLang;
-        }
-
-        // Определяем текущий язык по URL
-        const currentPath = window.location.pathname;
-        if (currentPath.includes('privacy-ru.html')) {
-            return 'ru';
-        } else if (currentPath.includes('privacy-en.html')) {
-            return 'en';
-        }
-        
-        // По умолчанию английский
-        return 'en';
     }
 
     init() {
